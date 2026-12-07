@@ -79,10 +79,16 @@ public final class MainActivity extends Activity {
             if(checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED)
                 requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS},3);
         });
+        registerUsbResultReceiver();
+        refresh();
+    }
+    @android.annotation.SuppressLint("UnspecifiedRegisterReceiverFlag")
+    private void registerUsbResultReceiver(){
         IntentFilter filter=new IntentFilter(PERMISSION);
         if(Build.VERSION.SDK_INT>=33)registerReceiver(permissionResult,filter,Context.RECEIVER_NOT_EXPORTED);
+        // Pre-33 has no NOT_EXPORTED flag. A signature permission restricts the
+        // legacy receiver to our own PendingIntent sender; newer systems use the flag above.
         else registerReceiver(permissionResult,filter,"com.revcam.bench.INTERNAL_USB_RESULT",null);
-        refresh();
     }
     @Override protected void onStart(){
         super.onStart();visible=true;bound=bindService(new Intent(this,MonitorService.class),binding,BIND_AUTO_CREATE);ui.post(render);
