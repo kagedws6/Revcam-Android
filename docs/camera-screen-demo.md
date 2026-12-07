@@ -42,6 +42,9 @@ can hide overlays; the permission is not a guarantee that every app permits them
 
 ## Checks
 
+See [recorded tablet results](camera-screen-test-results.md) for tested behavior
+and the remaining physical checks.
+
 - Manual screen opens/closes in both orientations without covering system controls.
 - Overlay permission denial keeps the app usable and does not start the simulator.
 - Reverse ON/OFF opens/closes the view above the headunit app.
