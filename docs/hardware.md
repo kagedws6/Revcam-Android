@@ -21,18 +21,36 @@ in the revision-specific BOM rather than being inferred from shopping-list conte
 
 ## Selected candidates
 
+The owner has ordered the hub, USB extensions, AV capture board and RCA adapter.
+Confirm the delivered models/variants against the references below. Jumper wires
+are already available. Tests will use fused vehicle power while parked, so no
+separate bench power supply is required for this build.
+
+An ESP32-family board from another project and an unused camera from an Android
+Auto-style kit may be borrowed **only for initial testing**. Neither model has
+been identified or qualified yet. The owner still intends to buy the main-list
+Aideepen ESP32-S3 Mini and eRapta ERT01 once the prototype is proven. Keep the
+carrier geometry based on the selected Mini; do not redesign around a temporary
+test board or treat temporary hardware as validated final hardware.
+
+Before borrowing the board, identify its exact chip/board and native USB port,
+check pin assignments, and establish a way to restore its existing project
+firmware/configuration before flashing. Before powering the camera, establish
+its voltage, polarity, pinout and CVBS output from its label or kit documentation.
+Do not apply the ERT01's voltage specification to an unidentified kit camera.
+
 | Item | Exact reference | State |
 | --- | --- | --- |
 | Tablet | Samsung Galaxy Tab A9+, Android 16 / One UI 8 | User-owned |
-| Hub | Anker 332 A8355, [B0BQLLB61B](https://www.amazon.com/dp/B0BQLLB61B/) | Proposed; simultaneous charging/video untested |
-| Rear camera | eRapta ERT01 CVBS, [B074KZSVD6](https://www.amazon.com/dp/B074KZSVD6/) | Proposed; includes long RCA cable |
-| Capture | ATCCPYDM C2U USB-A, [B0CYBZR77Z](https://www.amazon.com/dp/B0CYBZR77Z/) | Listing advertises UVC/Android; power and latency unverified |
-| Controller | Aideepen S3 Mini, [B0H3PJD525](https://www.amazon.com/dp/B0H3PJD525/) | Selected candidate; native USB advertised |
+| Hub | Anker 332 A8355, [B0BQLLB61B](https://www.amazon.com/dp/B0BQLLB61B/) | Ordered; simultaneous charging/video untested |
+| Rear camera | eRapta ERT01 CVBS, [B074KZSVD6](https://www.amazon.com/dp/B074KZSVD6/) | Intended final camera; not ordered; temporary kit camera may be tested first |
+| Capture | ATCCPYDM C2U USB-A, [B0CYBZR77Z](https://www.amazon.com/dp/B0CYBZR77Z/) | Ordered; UVC advertised; power and latency unverified |
+| Controller | Aideepen S3 Mini, [B0H3PJD525](https://www.amazon.com/dp/B0H3PJD525/) | Intended final board; not ordered; temporary board to identify first |
 | Bench optocoupler | PC817C DIP-4, [B0FND4D41V](https://www.amazon.com/dp/B0FND4D41V/) | Optional loose stock; verify actual parts before use |
-| Video connector | Female RCA terminal adapter, [B09B1S56PD](https://www.amazon.com/dp/B09B1S56PD/) | Video signal plus shield/ground |
-| USB extension | 12-inch USB-A extension, [B0HF8NJKG2](https://www.amazon.com/dp/B0HF8NJKG2/) | Strain relief / mounting convenience |
+| Video connector | Female RCA terminal adapter, [B09B1S56PD](https://www.amazon.com/dp/B09B1S56PD/) | Ordered; video signal plus shield/ground |
+| USB extension | 12-inch USB-A extension, [B0HF8NJKG2](https://www.amazon.com/dp/B0HF8NJKG2/) | Ordered; strain relief / mounting convenience |
 
-The camera needs vehicle-side 12–24V, not the capture board's 5V camera output.
+The specified ERT01 needs vehicle-side 12–24V, not the capture board's 5V camera output.
 Confirm any existing factory camera wiring before reuse: voltage, pinout and
 signal format are not established. CVBS is standard-definition video even where
 marketing advertises an HD sensor or upscaled USB output.
