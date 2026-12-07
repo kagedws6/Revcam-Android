@@ -1,5 +1,8 @@
 # Roadmap
 
+Paused awaiting ordered parts, estimated December 8, 2026. Resume from the
+[project checkpoint](project-status.md); identify borrowed test hardware first.
+
 ## Completed draft work
 
 - Record the user's tablet, radio, wireless phone and separate phone-charger setup.

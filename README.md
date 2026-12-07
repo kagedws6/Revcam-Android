@@ -1,12 +1,15 @@
 # Revcam-Android
 
 Add a wired reverse camera to an Android tablet used as an Android Auto display.
-The controller reads a protected reverse-light signal and reports it over USB;
-an Android companion app is planned to display the camera over Open Headunit.
+The controller reports reverse state over USB; the Android app includes a simulated
+camera-screen overlay. Live video and vehicle integration are still in development.
+
+**Project paused awaiting parts, estimated Tuesday, December 8, 2026.**
+See the [current checkpoint and resume steps](docs/project-status.md).
 
 **Status: USB bench prototype. Android trigger-monitor source, a local demo and
-ESP32-S3 firmware are included. Physical USB/tablet behavior is not yet verified;
-the manual camera screen and simulated reverse overlay can be tested without parts.
+ESP32-S3 firmware are included. Manual screen and simulated overlay behavior have
+been checked on the A9+; physical controller/capture USB behavior is not yet verified.
 Live USB-camera preview and hardware-driven camera display remain outstanding. The PCB is
 unrouted and has not passed KiCad ERC/DRC, fit checks, transient tests or vehicle
 testing. Do not order or install the current carrier draft.**

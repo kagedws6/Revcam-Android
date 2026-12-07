@@ -22,6 +22,8 @@ in the revision-specific BOM rather than being inferred from shopping-list conte
 ## Selected candidates
 
 The owner has ordered the hub, USB extensions, AV capture board and RCA adapter.
+Owner-reported delivery estimate: Tuesday, December 8, 2026. Work is paused until
+arrival; see the [project checkpoint](project-status.md) for the resume sequence.
 Confirm the delivered models/variants against the references below. Jumper wires
 are already available. Tests will use fused vehicle power while parked, so no
 separate bench power supply is required for this build.
