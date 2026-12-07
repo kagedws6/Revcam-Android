@@ -1,5 +1,9 @@
 # Hardware and sourcing
 
+The next carrier revision must include **PWR (green)** and **REV (amber)** LEDs.
+See [carrier requirements](carrier-requirements.md) for their meaning, reserved
+GPIO10 output and enclosure visibility requirements. These are not in R0 yet.
+
 ## Shared shopping list
 
 [Amazon parts list — diy android auto](https://www.amazon.com/hz/wishlist/ls/368V9A5JNCJUY?ref_=wl_share)

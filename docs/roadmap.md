@@ -20,6 +20,7 @@
 
 ## Hardware release
 
+- Add PWR/REV indicators and the GPIO10 firmware output per [carrier requirements](carrier-requirements.md).
 - Review/prototype the protected input circuit and qualify component choices.
 - Confirm socket geometry and replace provisional footprint geometry with verified parts.
 - Correct symbol electrical types, complete routing, run ERC/DRC and review outputs.
