@@ -18,6 +18,15 @@ controller firmware is included yet.**
 - eRapta ERT01 CVBS camera and ATCCPYDM USB-A UVC capture board are proposed video hardware.
 - Aideepen ESP32-S3 Mini is the selected socketed controller candidate.
 
+## Parts list
+
+[Shared Amazon parts list — diy android auto](https://www.amazon.com/hz/wishlist/ls/368V9A5JNCJUY?ref_=wl_share)
+
+This is the evolving shopping list for the prototype. For exact models, variants,
+required specifications and validation status, see [Hardware and sourcing](docs/hardware.md).
+The list may contain multipacks or optional bench supplies; it is not a verified
+complete build BOM. The final carrier assembly BOM will be versioned with its PCB revision.
+
 ## Project files
 
 | Location | Contents |

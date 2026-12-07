@@ -1,5 +1,20 @@
 # Hardware and sourcing
 
+## Shared shopping list
+
+[Amazon parts list — diy android auto](https://www.amazon.com/hz/wishlist/ls/368V9A5JNCJUY?ref_=wl_share)
+
+Use this list as a convenient shopping reference alongside the exact product
+identifiers below. Listings, prices, availability and selected variants can change.
+The list is maintained by the project owner and may include spare quantities or
+optional prototyping stock; it does not establish compatibility or completeness.
+
+For a repeatable build, record the exact purchased model/variant and quantity,
+then record its test result. Any replacement camera/capture pair must match video
+format and interface requirements; any replacement controller must preserve the
+verified USB behavior, pinout and socket geometry. Carrier assembly parts belong
+in the revision-specific BOM rather than being inferred from shopping-list contents.
+
 ## Selected candidates
 
 | Item | Exact reference | State |
