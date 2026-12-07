@@ -53,7 +53,7 @@ public final class MonitorService extends Service {
         PendingIntent content=PendingIntent.getActivity(this,0,open,PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);
         PendingIntent stop=PendingIntent.getService(this,1,new Intent(this,MonitorService.class).setAction(STOP),PendingIntent.FLAG_UPDATE_CURRENT|PendingIntent.FLAG_IMMUTABLE);
         Notification notification=new Notification.Builder(this,CHANNEL)
-                .setSmallIcon(android.R.drawable.stat_sys_data_usb).setContentTitle("Revcam controller session")
+                .setSmallIcon(R.drawable.ic_controller).setContentTitle("Revcam controller session")
                 .setContentText("USB trigger monitor active — camera video not implemented")
                 .setContentIntent(content).addAction(new Notification.Action.Builder(null,"Stop",stop).build())
                 .setOngoing(true).build();
