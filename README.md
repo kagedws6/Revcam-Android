@@ -6,13 +6,15 @@ an Android companion app is planned to display the camera over Open Headunit.
 
 **Status: USB bench prototype. Android trigger-monitor source, a local demo and
 ESP32-S3 firmware are included. Physical USB/tablet behavior is not yet verified;
-camera preview and automatic camera display are the next milestone. The PCB is
+the manual camera screen and simulated reverse overlay can be tested without parts.
+Live USB-camera preview and hardware-driven camera display remain outstanding. The PCB is
 unrouted and has not passed KiCad ERC/DRC, fit checks, transient tests or vehicle
 testing. Do not order or install the current carrier draft.**
 
 Start with the [first bench test](docs/bench-test.md). Download build artifacts
 from a successful [Bench prototype build](https://github.com/kagedws6/Revcam-Android/actions/workflows/bench-build.yml).
 The Android demo can run before the controller arrives.
+Try the [camera-screen and overlay demo](docs/camera-screen-demo.md) on the tablet.
 
 ## Current system
 

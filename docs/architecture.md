@@ -4,8 +4,10 @@
 
 The Android app monitors native USB CDC states from the ESP32-S3 firmware. A
 GPIO4-to-GND switch simulates reverse. It includes a local demo and a user-started
-foreground service; stale states show UNKNOWN. Camera video and overlays are
-not implemented yet. See the [bench guide](bench-test.md). The installed-vehicle
+foreground service; stale states show UNKNOWN. A separate user-started simulator
+opens an empty camera screen over other apps; it is not connected to USB signals.
+Live camera video is not implemented yet. See the [bench guide](bench-test.md) and
+[camera-screen demo](camera-screen-demo.md). The installed-vehicle
 behavior below describes the planned system.
 
 ## Independent video and trigger paths

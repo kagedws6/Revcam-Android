@@ -7,6 +7,7 @@ tab, download **revcam-bench-apk**, extract it and install `app-debug.apk` on th
 tablet. Android may ask you to allow installation from the app opening that file.
 Open **Revcam Bench → Run demo**. The screen must explicitly say **DEMO**. Toggle
 simulated reverse. This checks the UI only; it does not test USB or a camera.
+Version 0.2.0 also includes a [camera-screen and overlay demo](camera-screen-demo.md).
 
 ## With the S3 Mini
 

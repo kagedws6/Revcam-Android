@@ -4,9 +4,14 @@ An Android 8+ USB trigger monitor targeting Android 16. It shows reverse/accesso
 auxiliary/button states, frame age and rejected lines. The app includes a clearly
 labeled local demo that stops when the screen leaves the foreground.
 
-**This revision does not display camera video, overlay Open Headunit or automatically
-start at boot.** It requests USB-device access and optional notification permission;
-it has no camera, location, microphone or internet permission.
+Version 0.2.0 adds a manual camera-unavailable screen and a five-minute simulated
+reverse overlay. See the [camera-screen demo guide](../docs/camera-screen-demo.md).
+The owner must grant Android's Appear on top permission for the overlay; the manual
+screen works without it. The overlay's simulated trigger is independent of USB.
+
+**This revision does not display camera video or automatically start at boot.**
+It requests USB-device access, optional notification permission and optional overlay
+access. It has no camera, location, microphone or internet permission.
 
 The live USB session uses a user-started `connectedDevice` foreground service with
 a Stop notification action. Only native Espressif (VID 303A) devices exposing one

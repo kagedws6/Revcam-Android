@@ -9,13 +9,14 @@
 - Check generated-file syntax and pad-net consistency.
 - Implement ESP32-S3 USB firmware, Android trigger monitor and local demo.
 - Add protocol tests, pinned build settings and downloadable CI artifacts.
+- Add manual camera-unavailable screen and a timed simulated-reverse overlay.
 
 ## Next: prove the signal and video paths
 
 - Measure the shipped ESP32 mini and verify native USB.
 - Exercise the included firmware and Android USB receiver on physical hardware.
 - Confirm hub charging plus camera preview on the A9+.
-- Demonstrate button-simulated reverse overlay while Open Headunit stays connected.
+- Test the simulated reverse overlay during an actual wireless Android Auto session.
 - Measure both startup and frame delay, then test reconnect and failure behavior.
 
 ## Hardware release

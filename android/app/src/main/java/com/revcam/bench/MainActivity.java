@@ -7,6 +7,8 @@ import android.content.pm.PackageManager;
 import android.graphics.Color;
 import android.hardware.usb.*;
 import android.os.*;
+import android.net.Uri;
+import android.provider.Settings;
 import android.view.*;
 import android.widget.*;
 import com.revcam.protocol.*;
@@ -56,7 +58,19 @@ public final class MainActivity extends Activity {
         });
         scroll.addView(layout);setContentView(scroll);
         text(layout,"Revcam Bench",30);
-        text(layout,"USB trigger prototype · camera video is not included yet",16);
+        text(layout,"Camera-screen demo and USB trigger monitor · no live video yet",16);
+        button(layout,"Open camera screen",v->startActivity(new Intent(this,CameraActivity.class)));
+        button(layout,"Allow camera overlay",v->startActivity(new Intent(Settings.ACTION_MANAGE_OVERLAY_PERMISSION,
+                Uri.parse("package:"+getPackageName()))));
+        button(layout,"Start overlay demo (5 minutes)",v->{
+            if(!Settings.canDrawOverlays(this)){
+                status.setText("Tap Allow camera overlay, enable Revcam Bench, then return and start the demo.");return;
+            }
+            stopDemo();
+            startForegroundService(new Intent(this,OverlayDemoService.class).setAction(OverlayDemoService.START));
+            status.setText("Overlay demo started. Open your headunit app; use the floating Reverse ON button.");
+        });
+        button(layout,"Stop overlay demo",v->stopService(new Intent(this,OverlayDemoService.class)));
         mode=text(layout,"NO ACTIVE SESSION",18);
         reverse=text(layout,"REVERSE: UNKNOWN",34);
         reverse.setPadding(0,dp(28),0,dp(20));
