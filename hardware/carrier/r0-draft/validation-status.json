@@ -1,0 +1,49 @@
+{
+  "status": "NOMINAL_CALCULATIONS_ONLY_NOT_TRANSIENT_VALIDATION",
+  "inputs": [
+    {
+      "input_V": 9,
+      "assumed_LED_V": 1.2,
+      "LED_mA": 3.9,
+      "each_input_resistor_W": 0.0152
+    },
+    {
+      "input_V": 12,
+      "assumed_LED_V": 1.2,
+      "LED_mA": 5.4,
+      "each_input_resistor_W": 0.0292
+    },
+    {
+      "input_V": 14.4,
+      "assumed_LED_V": 1.2,
+      "LED_mA": 6.6,
+      "each_input_resistor_W": 0.0436
+    },
+    {
+      "input_V": 16,
+      "assumed_LED_V": 1.2,
+      "LED_mA": 7.4,
+      "each_input_resistor_W": 0.0548
+    }
+  ],
+  "pullup_mA": 0.33,
+  "nominal_RC_ms": 1.0,
+  "component_count": 47,
+  "unrouted": true,
+  "geometry_assumptions": [
+    "15.24mm controller socket row spacing",
+    "all provisional footprints"
+  ],
+  "checks": {
+    "unique_references": true,
+    "symbol_pad_pin_counts_match": true,
+    "no_direct_vehicle_logic_ground_bridge_in_netlist": true,
+    "four_signal_GPIO_assignments_match": true,
+    "kicad_ERC_DRC": "NOT RUN",
+    "hardware_test": "NOT RUN",
+    "kicad_files_parse_as_sexpressions": true,
+    "parsed_PCB_pad_nets_match_manifest": true,
+    "schematic_instance_count": 47,
+    "PCB_footprint_count_including_holes": 51
+  }
+}

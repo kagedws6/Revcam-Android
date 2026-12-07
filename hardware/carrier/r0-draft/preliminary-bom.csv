@@ -1,0 +1,48 @@
+Reference,Quantity,Value,Proposed MPN,Package / assembly,Note
+J1,1,REVERSE / RETURN,1715721,Through-hole / verify footprint,"Vehicle signal input only; pin 2 is vehicle return, never logic ground"
+R11,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,"Input limiting, pulse qualification pending"
+D11,1,SMBJ18CA,SMBJ18CA,SMB / SMT,Bidirectional; protected node AFTER first series resistor
+R12,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,LED current limiting
+D12,1,1N4007,1N4007-E3/54,Through-hole / verify footprint,Pin 1 cathode to LED anode; antiparallel LED protection
+U1,1,VO617A-3 / PC817C,VO617A-3,Through-hole / verify footprint,"Documented factory candidate; user PC817C for bench, verify device and CTR"
+R13,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,Logic pull-up
+C1,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,1 ms nominal RC with pull-up; firmware debounce also required
+R14,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,GPIO series resistor
+J2,1,ACC_SENSE / RETURN,1715721,Through-hole / verify footprint,"Vehicle signal input only; pin 2 is vehicle return, never logic ground"
+R21,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,"Input limiting, pulse qualification pending"
+D21,1,SMBJ18CA,SMBJ18CA,SMB / SMT,Bidirectional; protected node AFTER first series resistor
+R22,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,LED current limiting
+D22,1,1N4007,1N4007-E3/54,Through-hole / verify footprint,Pin 1 cathode to LED anode; antiparallel LED protection
+U2,1,VO617A-3 / PC817C,VO617A-3,Through-hole / verify footprint,"Documented factory candidate; user PC817C for bench, verify device and CTR"
+R23,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,Logic pull-up
+C2,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,1 ms nominal RC with pull-up; firmware debounce also required
+R24,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,GPIO series resistor
+J3,1,AUX1 / RETURN,1715721,Through-hole / verify footprint,"Vehicle signal input only; pin 2 is vehicle return, never logic ground"
+R31,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,"Input limiting, pulse qualification pending"
+D31,1,SMBJ18CA,SMBJ18CA,SMB / SMT,Bidirectional; protected node AFTER first series resistor
+R32,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,LED current limiting
+D32,1,1N4007,1N4007-E3/54,Through-hole / verify footprint,Pin 1 cathode to LED anode; antiparallel LED protection
+U3,1,VO617A-3 / PC817C,VO617A-3,Through-hole / verify footprint,"Documented factory candidate; user PC817C for bench, verify device and CTR"
+R33,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,Logic pull-up
+C3,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,1 ms nominal RC with pull-up; firmware debounce also required
+R34,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,GPIO series resistor
+J4,1,AUX2 / RETURN,1715721,Through-hole / verify footprint,"Vehicle signal input only; pin 2 is vehicle return, never logic ground"
+R41,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,"Input limiting, pulse qualification pending"
+D41,1,SMBJ18CA,SMBJ18CA,SMB / SMT,Bidirectional; protected node AFTER first series resistor
+R42,1,1k 1W,PR01000101001JA100,Through-hole / verify footprint,LED current limiting
+D42,1,1N4007,1N4007-E3/54,Through-hole / verify footprint,Pin 1 cathode to LED anode; antiparallel LED protection
+U4,1,VO617A-3 / PC817C,VO617A-3,Through-hole / verify footprint,"Documented factory candidate; user PC817C for bench, verify device and CTR"
+R43,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,Logic pull-up
+C4,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,1 ms nominal RC with pull-up; firmware debounce also required
+R44,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,GPIO series resistor
+J5,1,ESP32 LEFT SOCKET,TBD: female 1x9 2.54mm,Through-hole / verify footprint,"Owner installs ESP32 mini; row spacing 15.24mm ASSUMED, must measure"
+J6,1,ESP32 RIGHT SOCKET,TBD: female 1x9 2.54mm,Through-hole / verify footprint,USB end toward top edge; do not connect VBUS to vehicle power
+J7,1,BUTTON 1,1715721,Through-hole / verify footprint,"Dry contact only; short internal/local wiring, not a vehicle voltage input"
+R71,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,
+R72,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,
+C7,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,
+J8,1,BUTTON 2,1715721,Through-hole / verify footprint,"Dry contact only; short internal/local wiring, not a vehicle voltage input"
+R81,1,1k,MFR-25FBF52-1K,Through-hole / verify footprint,
+R82,1,10k,MFR-25FBF52-10K,Through-hole / verify footprint,
+C8,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,
+C9,1,100nF 50V,K104K15X7RF5TL2,Through-hole / verify footprint,Local rail bypass; ESP32 regulator and USB are on daughterboard

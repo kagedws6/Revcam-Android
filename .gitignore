@@ -1,0 +1,18 @@
+# Generated packages and local environments
+build/
+.venv/
+__pycache__/
+*.py[cod]
+
+# KiCad local state and recovery files
+*-backups/
+*.kicad_prl
+*.lck
+~*.lck
+*.bak
+
+# Tool / OS local files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

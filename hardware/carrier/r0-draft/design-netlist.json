@@ -1,0 +1,1489 @@
+{
+  "status": "PRELIMINARY_UNROUTED_NOT_FOR_FABRICATION",
+  "parts": [
+    {
+      "ref": "J1",
+      "value": "REVERSE / RETURN",
+      "kind": "J2",
+      "nets": [
+        "REVERSE_12V",
+        "VRET1"
+      ],
+      "sch": [
+        18,
+        56
+      ],
+      "pcb": [
+        6,
+        15
+      ],
+      "mpn": "1715721",
+      "note": "Vehicle signal input only; pin 2 is vehicle return, never logic ground",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R11",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "REVERSE_12V",
+        "CLAMP1"
+      ],
+      "sch": [
+        55,
+        51
+      ],
+      "pcb": [
+        19,
+        15
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "Input limiting, pulse qualification pending",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D11",
+      "value": "SMBJ18CA",
+      "kind": "TVS",
+      "nets": [
+        "CLAMP1",
+        "VRET1"
+      ],
+      "sch": [
+        84,
+        65
+      ],
+      "pcb": [
+        29,
+        21
+      ],
+      "mpn": "SMBJ18CA",
+      "note": "Bidirectional; protected node AFTER first series resistor",
+      "pad_locations": [
+        [
+          -2.15,
+          0
+        ],
+        [
+          2.15,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R12",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "CLAMP1",
+        "LED1"
+      ],
+      "sch": [
+        110,
+        51
+      ],
+      "pcb": [
+        35,
+        15
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "LED current limiting",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D12",
+      "value": "1N4007",
+      "kind": "D",
+      "nets": [
+        "LED1",
+        "VRET1"
+      ],
+      "sch": [
+        139,
+        65
+      ],
+      "pcb": [
+        40,
+        23
+      ],
+      "mpn": "1N4007-E3/54",
+      "note": "Pin 1 cathode to LED anode; antiparallel LED protection",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "U1",
+      "value": "VO617A-3 / PC817C",
+      "kind": "OPTO",
+      "nets": [
+        "LED1",
+        "VRET1",
+        "LGND",
+        "SENSE1"
+      ],
+      "sch": [
+        175,
+        56
+      ],
+      "pcb": [
+        49,
+        15
+      ],
+      "mpn": "VO617A-3",
+      "note": "Documented factory candidate; user PC817C for bench, verify device and CTR",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          7.62,
+          2.54
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R13",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "SENSE1"
+      ],
+      "sch": [
+        213,
+        49
+      ],
+      "pcb": [
+        65,
+        15
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "Logic pull-up",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C1",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "SENSE1",
+        "LGND"
+      ],
+      "sch": [
+        244,
+        65
+      ],
+      "pcb": [
+        72,
+        22
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "1 ms nominal RC with pull-up; firmware debounce also required",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R14",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "SENSE1",
+        "GPIO4"
+      ],
+      "sch": [
+        275,
+        51
+      ],
+      "pcb": [
+        79,
+        15
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "GPIO series resistor",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "J2",
+      "value": "ACC_SENSE / RETURN",
+      "kind": "J2",
+      "nets": [
+        "ACC_SENSE_12V",
+        "VRET2"
+      ],
+      "sch": [
+        18,
+        102
+      ],
+      "pcb": [
+        6,
+        33
+      ],
+      "mpn": "1715721",
+      "note": "Vehicle signal input only; pin 2 is vehicle return, never logic ground",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R21",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "ACC_SENSE_12V",
+        "CLAMP2"
+      ],
+      "sch": [
+        55,
+        97
+      ],
+      "pcb": [
+        19,
+        33
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "Input limiting, pulse qualification pending",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D21",
+      "value": "SMBJ18CA",
+      "kind": "TVS",
+      "nets": [
+        "CLAMP2",
+        "VRET2"
+      ],
+      "sch": [
+        84,
+        111
+      ],
+      "pcb": [
+        29,
+        39
+      ],
+      "mpn": "SMBJ18CA",
+      "note": "Bidirectional; protected node AFTER first series resistor",
+      "pad_locations": [
+        [
+          -2.15,
+          0
+        ],
+        [
+          2.15,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R22",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "CLAMP2",
+        "LED2"
+      ],
+      "sch": [
+        110,
+        97
+      ],
+      "pcb": [
+        35,
+        33
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "LED current limiting",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D22",
+      "value": "1N4007",
+      "kind": "D",
+      "nets": [
+        "LED2",
+        "VRET2"
+      ],
+      "sch": [
+        139,
+        111
+      ],
+      "pcb": [
+        40,
+        41
+      ],
+      "mpn": "1N4007-E3/54",
+      "note": "Pin 1 cathode to LED anode; antiparallel LED protection",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "U2",
+      "value": "VO617A-3 / PC817C",
+      "kind": "OPTO",
+      "nets": [
+        "LED2",
+        "VRET2",
+        "LGND",
+        "SENSE2"
+      ],
+      "sch": [
+        175,
+        102
+      ],
+      "pcb": [
+        49,
+        33
+      ],
+      "mpn": "VO617A-3",
+      "note": "Documented factory candidate; user PC817C for bench, verify device and CTR",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          7.62,
+          2.54
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R23",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "SENSE2"
+      ],
+      "sch": [
+        213,
+        95
+      ],
+      "pcb": [
+        65,
+        33
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "Logic pull-up",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C2",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "SENSE2",
+        "LGND"
+      ],
+      "sch": [
+        244,
+        111
+      ],
+      "pcb": [
+        72,
+        40
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "1 ms nominal RC with pull-up; firmware debounce also required",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R24",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "SENSE2",
+        "GPIO5"
+      ],
+      "sch": [
+        275,
+        97
+      ],
+      "pcb": [
+        79,
+        33
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "GPIO series resistor",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "J3",
+      "value": "AUX1 / RETURN",
+      "kind": "J2",
+      "nets": [
+        "AUX1_12V",
+        "VRET3"
+      ],
+      "sch": [
+        18,
+        148
+      ],
+      "pcb": [
+        6,
+        51
+      ],
+      "mpn": "1715721",
+      "note": "Vehicle signal input only; pin 2 is vehicle return, never logic ground",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R31",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "AUX1_12V",
+        "CLAMP3"
+      ],
+      "sch": [
+        55,
+        143
+      ],
+      "pcb": [
+        19,
+        51
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "Input limiting, pulse qualification pending",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D31",
+      "value": "SMBJ18CA",
+      "kind": "TVS",
+      "nets": [
+        "CLAMP3",
+        "VRET3"
+      ],
+      "sch": [
+        84,
+        157
+      ],
+      "pcb": [
+        29,
+        57
+      ],
+      "mpn": "SMBJ18CA",
+      "note": "Bidirectional; protected node AFTER first series resistor",
+      "pad_locations": [
+        [
+          -2.15,
+          0
+        ],
+        [
+          2.15,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R32",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "CLAMP3",
+        "LED3"
+      ],
+      "sch": [
+        110,
+        143
+      ],
+      "pcb": [
+        35,
+        51
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "LED current limiting",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D32",
+      "value": "1N4007",
+      "kind": "D",
+      "nets": [
+        "LED3",
+        "VRET3"
+      ],
+      "sch": [
+        139,
+        157
+      ],
+      "pcb": [
+        40,
+        59
+      ],
+      "mpn": "1N4007-E3/54",
+      "note": "Pin 1 cathode to LED anode; antiparallel LED protection",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "U3",
+      "value": "VO617A-3 / PC817C",
+      "kind": "OPTO",
+      "nets": [
+        "LED3",
+        "VRET3",
+        "LGND",
+        "SENSE3"
+      ],
+      "sch": [
+        175,
+        148
+      ],
+      "pcb": [
+        49,
+        51
+      ],
+      "mpn": "VO617A-3",
+      "note": "Documented factory candidate; user PC817C for bench, verify device and CTR",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          7.62,
+          2.54
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R33",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "SENSE3"
+      ],
+      "sch": [
+        213,
+        141
+      ],
+      "pcb": [
+        65,
+        51
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "Logic pull-up",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C3",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "SENSE3",
+        "LGND"
+      ],
+      "sch": [
+        244,
+        157
+      ],
+      "pcb": [
+        72,
+        58
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "1 ms nominal RC with pull-up; firmware debounce also required",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R34",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "SENSE3",
+        "GPIO6"
+      ],
+      "sch": [
+        275,
+        143
+      ],
+      "pcb": [
+        79,
+        51
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "GPIO series resistor",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "J4",
+      "value": "AUX2 / RETURN",
+      "kind": "J2",
+      "nets": [
+        "AUX2_12V",
+        "VRET4"
+      ],
+      "sch": [
+        18,
+        194
+      ],
+      "pcb": [
+        6,
+        69
+      ],
+      "mpn": "1715721",
+      "note": "Vehicle signal input only; pin 2 is vehicle return, never logic ground",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R41",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "AUX2_12V",
+        "CLAMP4"
+      ],
+      "sch": [
+        55,
+        189
+      ],
+      "pcb": [
+        19,
+        69
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "Input limiting, pulse qualification pending",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D41",
+      "value": "SMBJ18CA",
+      "kind": "TVS",
+      "nets": [
+        "CLAMP4",
+        "VRET4"
+      ],
+      "sch": [
+        84,
+        203
+      ],
+      "pcb": [
+        29,
+        75
+      ],
+      "mpn": "SMBJ18CA",
+      "note": "Bidirectional; protected node AFTER first series resistor",
+      "pad_locations": [
+        [
+          -2.15,
+          0
+        ],
+        [
+          2.15,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R42",
+      "value": "1k 1W",
+      "kind": "R",
+      "nets": [
+        "CLAMP4",
+        "LED4"
+      ],
+      "sch": [
+        110,
+        189
+      ],
+      "pcb": [
+        35,
+        69
+      ],
+      "mpn": "PR01000101001JA100",
+      "note": "LED current limiting",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          10.16,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "D42",
+      "value": "1N4007",
+      "kind": "D",
+      "nets": [
+        "LED4",
+        "VRET4"
+      ],
+      "sch": [
+        139,
+        203
+      ],
+      "pcb": [
+        40,
+        77
+      ],
+      "mpn": "1N4007-E3/54",
+      "note": "Pin 1 cathode to LED anode; antiparallel LED protection",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "U4",
+      "value": "VO617A-3 / PC817C",
+      "kind": "OPTO",
+      "nets": [
+        "LED4",
+        "VRET4",
+        "LGND",
+        "SENSE4"
+      ],
+      "sch": [
+        175,
+        194
+      ],
+      "pcb": [
+        49,
+        69
+      ],
+      "mpn": "VO617A-3",
+      "note": "Documented factory candidate; user PC817C for bench, verify device and CTR",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          7.62,
+          2.54
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R43",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "SENSE4"
+      ],
+      "sch": [
+        213,
+        187
+      ],
+      "pcb": [
+        65,
+        69
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "Logic pull-up",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C4",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "SENSE4",
+        "LGND"
+      ],
+      "sch": [
+        244,
+        203
+      ],
+      "pcb": [
+        72,
+        76
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "1 ms nominal RC with pull-up; firmware debounce also required",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R44",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "SENSE4",
+        "GPIO7"
+      ],
+      "sch": [
+        275,
+        189
+      ],
+      "pcb": [
+        79,
+        69
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "GPIO series resistor",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "J5",
+      "value": "ESP32 LEFT SOCKET",
+      "kind": "HDR9",
+      "nets": [
+        "UART_TX_NC",
+        "UART_RX_NC",
+        "GPIO1_NC",
+        "GPIO2_NC",
+        "GPIO3_NC",
+        "GPIO4",
+        "GPIO5",
+        "GPIO6",
+        "GPIO7"
+      ],
+      "sch": [
+        323,
+        65
+      ],
+      "pcb": [
+        99,
+        9
+      ],
+      "mpn": "TBD: female 1x9 2.54mm",
+      "note": "Owner installs ESP32 mini; row spacing 15.24mm ASSUMED, must measure",
+      "pad_locations": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          0,
+          5.08
+        ],
+        [
+          0,
+          7.62
+        ],
+        [
+          0,
+          10.16
+        ],
+        [
+          0,
+          12.7
+        ],
+        [
+          0,
+          15.24
+        ],
+        [
+          0,
+          17.78
+        ],
+        [
+          0,
+          20.32
+        ]
+      ]
+    },
+    {
+      "ref": "J6",
+      "value": "ESP32 RIGHT SOCKET",
+      "kind": "HDR9",
+      "nets": [
+        "VBUS_NC",
+        "LGND",
+        "+3V3",
+        "GPIO13_NC",
+        "GPIO12_NC",
+        "GPIO11_NC",
+        "GPIO10_NC",
+        "GPIO9",
+        "GPIO8"
+      ],
+      "sch": [
+        371,
+        65
+      ],
+      "pcb": [
+        114.24,
+        9
+      ],
+      "mpn": "TBD: female 1x9 2.54mm",
+      "note": "USB end toward top edge; do not connect VBUS to vehicle power",
+      "pad_locations": [
+        [
+          0,
+          0.0
+        ],
+        [
+          0,
+          2.54
+        ],
+        [
+          0,
+          5.08
+        ],
+        [
+          0,
+          7.62
+        ],
+        [
+          0,
+          10.16
+        ],
+        [
+          0,
+          12.7
+        ],
+        [
+          0,
+          15.24
+        ],
+        [
+          0,
+          17.78
+        ],
+        [
+          0,
+          20.32
+        ]
+      ]
+    },
+    {
+      "ref": "J7",
+      "value": "BUTTON 1",
+      "kind": "J2",
+      "nets": [
+        "BTN1",
+        "LGND"
+      ],
+      "sch": [
+        320,
+        128
+      ],
+      "pcb": [
+        105,
+        45
+      ],
+      "mpn": "1715721",
+      "note": "Dry contact only; short internal/local wiring, not a vehicle voltage input",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R71",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "BTN1",
+        "GPIO8"
+      ],
+      "sch": [
+        353,
+        124
+      ],
+      "pcb": [
+        93,
+        45
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R72",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "GPIO8"
+      ],
+      "sch": [
+        388,
+        124
+      ],
+      "pcb": [
+        93,
+        52
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C7",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "GPIO8",
+        "LGND"
+      ],
+      "sch": [
+        355,
+        140
+      ],
+      "pcb": [
+        104,
+        53
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "J8",
+      "value": "BUTTON 2",
+      "kind": "J2",
+      "nets": [
+        "BTN2",
+        "LGND"
+      ],
+      "sch": [
+        320,
+        171
+      ],
+      "pcb": [
+        105,
+        64
+      ],
+      "mpn": "1715721",
+      "note": "Dry contact only; short internal/local wiring, not a vehicle voltage input",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R81",
+      "value": "1k",
+      "kind": "R",
+      "nets": [
+        "BTN2",
+        "GPIO9"
+      ],
+      "sch": [
+        353,
+        167
+      ],
+      "pcb": [
+        93,
+        64
+      ],
+      "mpn": "MFR-25FBF52-1K",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "R82",
+      "value": "10k",
+      "kind": "R",
+      "nets": [
+        "+3V3",
+        "GPIO9"
+      ],
+      "sch": [
+        388,
+        167
+      ],
+      "pcb": [
+        93,
+        71
+      ],
+      "mpn": "MFR-25FBF52-10K",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          7.62,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C8",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "GPIO9",
+        "LGND"
+      ],
+      "sch": [
+        355,
+        183
+      ],
+      "pcb": [
+        104,
+        72
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    },
+    {
+      "ref": "C9",
+      "value": "100nF 50V",
+      "kind": "C",
+      "nets": [
+        "+3V3",
+        "LGND"
+      ],
+      "sch": [
+        350,
+        221
+      ],
+      "pcb": [
+        100,
+        77
+      ],
+      "mpn": "K104K15X7RF5TL2",
+      "note": "Local rail bypass; ESP32 regulator and USB are on daughterboard",
+      "pad_locations": [
+        [
+          0,
+          0
+        ],
+        [
+          5.08,
+          0
+        ]
+      ]
+    }
+  ],
+  "controller": {
+    "asin": "B0H3PJD525",
+    "size_mm": [
+      18,
+      23
+    ],
+    "socket_row_spacing_mm": 15.24,
+    "row_spacing_status": "ASSUMED_NOT_MEASURED",
+    "pitch_mm": 2.54,
+    "pins_per_row": 9
+  }
+}

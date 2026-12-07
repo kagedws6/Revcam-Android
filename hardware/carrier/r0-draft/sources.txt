@@ -1,0 +1,20 @@
+Selected board listing / pinout images
+https://www.amazon.com/dp/B0H3PJD525/
+
+Seller board guide
+https://m.media-amazon.com/images/I/A1a9NgqHzuL.pdf
+
+Vishay optocoupler datasheet
+https://www.vishay.com/docs/83430/vo617a.pdf
+
+Resistor sourcing candidate
+https://www.mouser.com/en/ProductDetail/Vishay-BC-Components/PR01000101001JA100
+
+TVS sourcing reference
+https://www.lcsc.com/product-detail/C83327.html
+
+Terminal candidate
+https://www.phoenixcontact.com/en-us/products/printed-circuit-board-terminal-mkds-15-2-508-1715721
+
+PCBWay assembly files
+https://www.pcbway.com/smt_ordering_guide.html

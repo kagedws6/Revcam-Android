@@ -1,0 +1,229 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1160" viewBox="0 0 1440 1160"><rect width="1440" height="1160" fill="#f4f7fb"/><style>text{font-family:Segoe UI,Arial,sans-serif;fill:#16263a}.tiny{font-size:12px}.small{font-size:15px}.label{font-size:18px;font-weight:600}</style>
+<text x="50" y="45" font-size="28" font-weight="700">Vehicle interface carrier · R0 placement draft</text>
+<text x="50" y="76" font-size="17" fill="#b23622">UNROUTED — NOT FOR FABRICATION — socket spacing and parts need verification</text>
+<rect x="110" y="120" width="1200" height="880" rx="15" fill="#174f43" stroke="#092d27" stroke-width="3"/>
+<circle cx="140" cy="150" r="16" fill="#f4f7fb"/>
+<circle cx="1280" cy="150" r="16" fill="#f4f7fb"/>
+<circle cx="1280" cy="970" r="16" fill="#f4f7fb"/>
+<circle cx="140" cy="970" r="16" fill="#f4f7fb"/>
+<path d="M 650 200 V 900" stroke="#f5d47a" stroke-width="2" stroke-dasharray="8 7"/>
+<text x="230" y="190" font-size="16" style="fill:white">VEHICLE SIGNALS</text>
+<text x="770" y="190" font-size="16" style="fill:white">USB / 3.3V LOGIC</text>
+<rect x="144.6" y="225" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="170" cy="270" r="5" fill="#e7c474"/>
+<circle cx="220.8" cy="270" r="5" fill="#e7c474"/>
+<text x="170" y="219" font-size="12" style="fill:white">J1</text>
+<rect x="290" y="255" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="300" cy="270" r="5" fill="#e7c474"/>
+<circle cx="401.6" cy="270" r="5" fill="#e7c474"/>
+<text x="300" y="249" font-size="12" style="fill:white">R11</text>
+<rect x="380" y="308" width="40" height="44" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="378.5" cy="330" r="5" fill="#e7c474"/>
+<circle cx="421.5" cy="330" r="5" fill="#e7c474"/>
+<text x="400" y="302" font-size="12" style="fill:white">D11</text>
+<rect x="450" y="255" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="460" cy="270" r="5" fill="#e7c474"/>
+<circle cx="561.6" cy="270" r="5" fill="#e7c474"/>
+<text x="460" y="249" font-size="12" style="fill:white">R12</text>
+<rect x="500" y="335" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="510" cy="350" r="5" fill="#e7c474"/>
+<circle cx="586.2" cy="350" r="5" fill="#e7c474"/>
+<text x="510" y="329" font-size="12" style="fill:white">D12</text>
+<rect x="586" y="256" width="104" height="54" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="600" cy="270" r="5" fill="#e7c474"/>
+<circle cx="600" cy="295.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="295.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="270" r="5" fill="#e7c474"/>
+<text x="600" y="250" font-size="12" style="fill:white">U1</text>
+<rect x="750" y="255" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="760" cy="270" r="5" fill="#e7c474"/>
+<circle cx="836.2" cy="270" r="5" fill="#e7c474"/>
+<text x="760" y="249" font-size="12" style="fill:white">R13</text>
+<rect x="820" y="325" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="830" cy="340" r="5" fill="#e7c474"/>
+<circle cx="880.8" cy="340" r="5" fill="#e7c474"/>
+<text x="830" y="319" font-size="12" style="fill:white">C1</text>
+<rect x="890" y="255" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="900" cy="270" r="5" fill="#e7c474"/>
+<circle cx="976.2" cy="270" r="5" fill="#e7c474"/>
+<text x="900" y="249" font-size="12" style="fill:white">R14</text>
+<rect x="144.6" y="405" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="170" cy="450" r="5" fill="#e7c474"/>
+<circle cx="220.8" cy="450" r="5" fill="#e7c474"/>
+<text x="170" y="399" font-size="12" style="fill:white">J2</text>
+<rect x="290" y="435" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="300" cy="450" r="5" fill="#e7c474"/>
+<circle cx="401.6" cy="450" r="5" fill="#e7c474"/>
+<text x="300" y="429" font-size="12" style="fill:white">R21</text>
+<rect x="380" y="488" width="40" height="44" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="378.5" cy="510" r="5" fill="#e7c474"/>
+<circle cx="421.5" cy="510" r="5" fill="#e7c474"/>
+<text x="400" y="482" font-size="12" style="fill:white">D21</text>
+<rect x="450" y="435" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="460" cy="450" r="5" fill="#e7c474"/>
+<circle cx="561.6" cy="450" r="5" fill="#e7c474"/>
+<text x="460" y="429" font-size="12" style="fill:white">R22</text>
+<rect x="500" y="515" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="510" cy="530" r="5" fill="#e7c474"/>
+<circle cx="586.2" cy="530" r="5" fill="#e7c474"/>
+<text x="510" y="509" font-size="12" style="fill:white">D22</text>
+<rect x="586" y="436" width="104" height="54" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="600" cy="450" r="5" fill="#e7c474"/>
+<circle cx="600" cy="475.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="475.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="450" r="5" fill="#e7c474"/>
+<text x="600" y="430" font-size="12" style="fill:white">U2</text>
+<rect x="750" y="435" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="760" cy="450" r="5" fill="#e7c474"/>
+<circle cx="836.2" cy="450" r="5" fill="#e7c474"/>
+<text x="760" y="429" font-size="12" style="fill:white">R23</text>
+<rect x="820" y="505" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="830" cy="520" r="5" fill="#e7c474"/>
+<circle cx="880.8" cy="520" r="5" fill="#e7c474"/>
+<text x="830" y="499" font-size="12" style="fill:white">C2</text>
+<rect x="890" y="435" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="900" cy="450" r="5" fill="#e7c474"/>
+<circle cx="976.2" cy="450" r="5" fill="#e7c474"/>
+<text x="900" y="429" font-size="12" style="fill:white">R24</text>
+<rect x="144.6" y="585" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="170" cy="630" r="5" fill="#e7c474"/>
+<circle cx="220.8" cy="630" r="5" fill="#e7c474"/>
+<text x="170" y="579" font-size="12" style="fill:white">J3</text>
+<rect x="290" y="615" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="300" cy="630" r="5" fill="#e7c474"/>
+<circle cx="401.6" cy="630" r="5" fill="#e7c474"/>
+<text x="300" y="609" font-size="12" style="fill:white">R31</text>
+<rect x="380" y="668" width="40" height="44" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="378.5" cy="690" r="5" fill="#e7c474"/>
+<circle cx="421.5" cy="690" r="5" fill="#e7c474"/>
+<text x="400" y="662" font-size="12" style="fill:white">D31</text>
+<rect x="450" y="615" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="460" cy="630" r="5" fill="#e7c474"/>
+<circle cx="561.6" cy="630" r="5" fill="#e7c474"/>
+<text x="460" y="609" font-size="12" style="fill:white">R32</text>
+<rect x="500" y="695" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="510" cy="710" r="5" fill="#e7c474"/>
+<circle cx="586.2" cy="710" r="5" fill="#e7c474"/>
+<text x="510" y="689" font-size="12" style="fill:white">D32</text>
+<rect x="586" y="616" width="104" height="54" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="600" cy="630" r="5" fill="#e7c474"/>
+<circle cx="600" cy="655.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="655.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="630" r="5" fill="#e7c474"/>
+<text x="600" y="610" font-size="12" style="fill:white">U3</text>
+<rect x="750" y="615" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="760" cy="630" r="5" fill="#e7c474"/>
+<circle cx="836.2" cy="630" r="5" fill="#e7c474"/>
+<text x="760" y="609" font-size="12" style="fill:white">R33</text>
+<rect x="820" y="685" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="830" cy="700" r="5" fill="#e7c474"/>
+<circle cx="880.8" cy="700" r="5" fill="#e7c474"/>
+<text x="830" y="679" font-size="12" style="fill:white">C3</text>
+<rect x="890" y="615" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="900" cy="630" r="5" fill="#e7c474"/>
+<circle cx="976.2" cy="630" r="5" fill="#e7c474"/>
+<text x="900" y="609" font-size="12" style="fill:white">R34</text>
+<rect x="144.6" y="765" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="170" cy="810" r="5" fill="#e7c474"/>
+<circle cx="220.8" cy="810" r="5" fill="#e7c474"/>
+<text x="170" y="759" font-size="12" style="fill:white">J4</text>
+<rect x="290" y="795" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="300" cy="810" r="5" fill="#e7c474"/>
+<circle cx="401.6" cy="810" r="5" fill="#e7c474"/>
+<text x="300" y="789" font-size="12" style="fill:white">R41</text>
+<rect x="380" y="848" width="40" height="44" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="378.5" cy="870" r="5" fill="#e7c474"/>
+<circle cx="421.5" cy="870" r="5" fill="#e7c474"/>
+<text x="400" y="842" font-size="12" style="fill:white">D41</text>
+<rect x="450" y="795" width="121.6" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="460" cy="810" r="5" fill="#e7c474"/>
+<circle cx="561.6" cy="810" r="5" fill="#e7c474"/>
+<text x="460" y="789" font-size="12" style="fill:white">R42</text>
+<rect x="500" y="875" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="510" cy="890" r="5" fill="#e7c474"/>
+<circle cx="586.2" cy="890" r="5" fill="#e7c474"/>
+<text x="510" y="869" font-size="12" style="fill:white">D42</text>
+<rect x="586" y="796" width="104" height="54" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="600" cy="810" r="5" fill="#e7c474"/>
+<circle cx="600" cy="835.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="835.4" r="5" fill="#e7c474"/>
+<circle cx="676.2" cy="810" r="5" fill="#e7c474"/>
+<text x="600" y="790" font-size="12" style="fill:white">U4</text>
+<rect x="750" y="795" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="760" cy="810" r="5" fill="#e7c474"/>
+<circle cx="836.2" cy="810" r="5" fill="#e7c474"/>
+<text x="760" y="789" font-size="12" style="fill:white">R43</text>
+<rect x="820" y="865" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="830" cy="880" r="5" fill="#e7c474"/>
+<circle cx="880.8" cy="880" r="5" fill="#e7c474"/>
+<text x="830" y="859" font-size="12" style="fill:white">C4</text>
+<rect x="890" y="795" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="900" cy="810" r="5" fill="#e7c474"/>
+<circle cx="976.2" cy="810" r="5" fill="#e7c474"/>
+<text x="900" y="789" font-size="12" style="fill:white">R44</text>
+<rect x="1087" y="197" width="26" height="229" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="1100" cy="210.0" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="235.4" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="260.8" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="286.2" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="311.6" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="337.0" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="362.4" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="387.8" r="5" fill="#e7c474"/>
+<circle cx="1100" cy="413.2" r="5" fill="#e7c474"/>
+<text x="1100" y="191" font-size="12" style="fill:white">J5</text>
+<rect x="1239.3999999999999" y="197" width="26" height="229" rx="3" fill="#242c3a" stroke="#b8dbcb"/>
+<circle cx="1252.3999999999999" cy="210.0" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="235.4" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="260.8" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="286.2" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="311.6" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="337.0" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="362.4" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="387.8" r="5" fill="#e7c474"/>
+<circle cx="1252.3999999999999" cy="413.2" r="5" fill="#e7c474"/>
+<text x="1252.3999999999999" y="191" font-size="12" style="fill:white">J6</text>
+<rect x="1134.6" y="525" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="1160" cy="570" r="5" fill="#e7c474"/>
+<circle cx="1210.8" cy="570" r="5" fill="#e7c474"/>
+<text x="1160" y="519" font-size="12" style="fill:white">J7</text>
+<rect x="1030" y="555" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1040" cy="570" r="5" fill="#e7c474"/>
+<circle cx="1116.2" cy="570" r="5" fill="#e7c474"/>
+<text x="1040" y="549" font-size="12" style="fill:white">R71</text>
+<rect x="1030" y="625" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1040" cy="640" r="5" fill="#e7c474"/>
+<circle cx="1116.2" cy="640" r="5" fill="#e7c474"/>
+<text x="1040" y="619" font-size="12" style="fill:white">R72</text>
+<rect x="1140" y="635" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1150" cy="650" r="5" fill="#e7c474"/>
+<circle cx="1200.8" cy="650" r="5" fill="#e7c474"/>
+<text x="1150" y="629" font-size="12" style="fill:white">C7</text>
+<rect x="1134.6" y="715" width="102" height="90" rx="3" fill="#65b894" stroke="#b8dbcb"/>
+<circle cx="1160" cy="760" r="5" fill="#e7c474"/>
+<circle cx="1210.8" cy="760" r="5" fill="#e7c474"/>
+<text x="1160" y="709" font-size="12" style="fill:white">J8</text>
+<rect x="1030" y="745" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1040" cy="760" r="5" fill="#e7c474"/>
+<circle cx="1116.2" cy="760" r="5" fill="#e7c474"/>
+<text x="1040" y="739" font-size="12" style="fill:white">R81</text>
+<rect x="1030" y="815" width="96.20000000000002" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1040" cy="830" r="5" fill="#e7c474"/>
+<circle cx="1116.2" cy="830" r="5" fill="#e7c474"/>
+<text x="1040" y="809" font-size="12" style="fill:white">R82</text>
+<rect x="1140" y="825" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1150" cy="840" r="5" fill="#e7c474"/>
+<circle cx="1200.8" cy="840" r="5" fill="#e7c474"/>
+<text x="1150" y="819" font-size="12" style="fill:white">C8</text>
+<rect x="1100" y="875" width="70.8" height="30" rx="3" fill="#d9d2b4" stroke="#b8dbcb"/>
+<circle cx="1110" cy="890" r="5" fill="#e7c474"/>
+<circle cx="1160.8" cy="890" r="5" fill="#e7c474"/>
+<text x="1110" y="869" font-size="12" style="fill:white">C9</text>
+<text x="115" y="210" font-size="14" style="fill:white">REVERSE</text>
+<text x="115" y="390" font-size="14" style="fill:white">ACC SENSE</text>
+<text x="115" y="570" font-size="14" style="fill:white">AUX 1</text>
+<text x="115" y="750" font-size="14" style="fill:white">AUX 2</text>
+<text x="50" y="1040" class="label">Controller: Aideepen ESP32-S3 Mini · socketed · USB-C powers the controller directly</text>
+<text x="50" y="1072" class="small">4 optocoupler input channels → GPIO4 / 5 / 6 / 7. Two dry-contact buttons → GPIO8 / 9.</text>
+<text x="50" y="1102" class="small">120 × 88 mm provisional board. Camera capture remains separate. No CAN, OBD or 12V output circuitry.</text>
+<text x="50" y="1132" class="small">Placement is a starting point; component courtyards, routing, isolation spacing and mechanical fit are not yet signed off.</text></svg>

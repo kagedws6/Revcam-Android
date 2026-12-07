@@ -1,0 +1,74 @@
+VEHICLE INTERFACE CARRIER — R0 DESIGN DRAFT
+2026-12-06 | NOT FOR FABRICATION OR VEHICLE INSTALLATION
+
+WHAT IS INCLUDED
+Editable KiCad 8-format schematic with embedded symbols; an UNROUTED PCB placement
+draft with embedded provisional footprints; electrical netlist; preliminary BOM;
+placement preview; nominal electrical calculations. No Gerbers or ordering ZIP.
+
+INTENT
+USB-only controller power through the Aideepen S3 Mini USB-C connector. Two 1x9
+female sockets hold the owner's board. No extra USB connector or USB hub is built
+into this carrier. The independent USB video capture adapter remains separate.
+Four positive-going vehicle signal inputs: REVERSE, ACC_SENSE, AUX1, AUX2. These
+are voltage-presence inputs, not precision voltage measurements or gear decoding.
+Two short local dry-contact button inputs. No vehicle voltage on button terminals.
+
+INPUT CIRCUIT (REPEATED FOUR TIMES)
+J signal -> R_A 1k 1W -> CLAMP -> R_B 1k 1W -> optocoupler LED anode.
+LED cathode -> J return (VRETn). SMBJ18CA from CLAMP to VRETn (bidirectional).
+1N4007 cathode -> LED anode; diode anode -> VRETn (antiparallel LED protection).
+Optocoupler emitter -> LGND; collector -> SENSE. 10k pulls SENSE to +3V3;
+100nF from SENSE to LGND; 1k series from SENSE to the GPIO. Active-low logic.
+VRET1..4 are not joined to LGND or to each other on the carrier. This prevents
+a direct carrier ground bridge, but does NOT guarantee whole-system isolation:
+USB chargers, AUX audio, capture equipment and the vehicle can create other paths.
+
+CONTROLLER CONNECTIONS (TOP VIEW, USB END UP)
+LEFT row from USB end: TX, RX, 1, 2, 3, 4, 5, 6, 7.
+RIGHT row from USB end: 5V, GND, 3V3, 13, 12, 11, 10, 9, 8.
+GPIO4 REVERSE; GPIO5 ACC_SENSE; GPIO6 AUX1; GPIO7 AUX2;
+GPIO8 BUTTON1; GPIO9 BUTTON2. GPIO3 is deliberately unused (battery sensing
+is mentioned by the seller guide). Native USB GPIO19/20 are not repurposed.
+VBUS/5V and unused socket pins are no-connects, not expansion power outputs.
+All symbol pins use passive electrical types in this generated draft: the
+schematic is NOT suitable for meaningful ERC until pin types are reviewed.
+
+MECHANICAL ASSUMPTIONS — MUST MEASURE
+Seller image says 23 x 18mm. Two rows of nine holes at 2.54mm pitch are visible.
+15.24mm row spacing is inferred, NOT dimensioned by the seller. Confirm row
+spacing, pad numbering/order, underside clearance, socket height, USB overhang,
+and actual board outline on the purchased board before fabrication. Terminal,
+socket and component footprints also need manufacturer drawing checks.
+Carrier outline 120 x 88mm, 1.6mm two-layer FR4 is provisional. Four 3.2mm holes
+at (3,3),(117,3),(117,85),(3,85) mm. Enclosure STL is deferred until fit is known.
+
+FACTORY ASSEMBLY
+VO617A-3 is the documented proposed sourcing part (DIP-4). The owner's PC817C
+parts may be evaluated on a bench prototype; do not authorize unknown substitute
+parts for factory assembly without CTR, pinout and footprint review. Owner installs
+the ESP32 daughterboard. Remaining MPNs are proposed, not sourcing-approved.
+No centroid is issued because the PCB placement is provisional. After routing and
+review, export Gerbers/drills, BOM, SMT placement file and assembly drawings.
+
+VALIDATION STILL REQUIRED
+1. Measure the actual S3 board and verify its pinout and USB behavior.
+2. Bench-test each optocoupler input at supply extremes and temperature; measure
+   digital low/high levels, leakage, input threshold and filtering.
+3. Design-review resistor pulse energy and TVS coordination against selected
+   automotive transient waveforms. This draft has NOT passed ISO 7637/16750 tests.
+4. Complete PCB routing, copper keepouts, clearance/courtyard review and KiCad ERC/DRC.
+   KiCad is not installed in the current environment; native-file loading has not
+   been verified. All pads are currently unrouted. Do not submit these files to fab.
+5. Verify normal hub current, USB reconnect, Android 16 background operation,
+   real video latency and reverse-overlay behavior before installation.
+6. Camera power stays separately fused on accessory power; input terminals do
+   not supply or switch camera power. Fuse signal takeoffs near their source to
+   protect wiring. Exact wire/fuse values depend on the installed harness.
+7. Firmware must report full state on reconnect, debounce inputs, use a heartbeat,
+   identify stale state and fail visibly. Not-in-reverse never implies Park.
+
+SHOPPING IMPLICATION
+Keep the S3 mini, USB data cable, camera, capture adapter, hub and RCA hardware.
+Loose components/perfboard are optional for bench prototyping if factory assembly
+is the chosen path. Do not buy different parts solely to match this preliminary BOM.

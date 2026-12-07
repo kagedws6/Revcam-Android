@@ -1,2 +1,59 @@
 # Revcam-Android
-adding a reverse cam to an android tablet
+
+Add a wired reverse camera to an Android tablet used as an Android Auto display.
+The controller reads a protected reverse-light signal and reports it over USB;
+an Android companion app is planned to display the camera over Open Headunit.
+
+**Status: early prototype design. The PCB is unrouted and has not passed KiCad
+ERC/DRC, mechanical-fit checks, automotive transient tests or vehicle testing.
+Do not order or install the current carrier draft. No working Android app or
+controller firmware is included yet.**
+
+## Current system
+
+- 2012 Kia Soul; factory radio receives tablet audio through its 3.5 mm AUX input.
+- Samsung Galaxy Tab A9+, One UI 8 / Android 16, running Open Headunit.
+- Pixel connects wirelessly and uses its own separate fast charger.
+- Anker 332 A8355 hub is the proposed tablet charging/data hub; compatibility needs testing.
+- eRapta ERT01 CVBS camera and ATCCPYDM USB-A UVC capture board are proposed video hardware.
+- Aideepen ESP32-S3 Mini is the selected socketed controller candidate.
+
+## Project files
+
+| Location | Contents |
+| --- | --- |
+| [hardware/carrier/r0-draft](hardware/carrier/r0-draft/) | Editable KiCad schematic, unrouted PCB, netlist, preliminary BOM and validation notes |
+| [Architecture](docs/architecture.md) | Video path, controller path, power and proposed behavior |
+| [Hardware and sourcing](docs/hardware.md) | Exact selected products, assembly approach and missing measurements |
+| [Validation plan](docs/validation.md) | Bench tests and gates before fabrication/installation |
+| [USB protocol proposal](docs/usb-protocol.md) | Draft state/heartbeat messages; not implemented |
+| [Roadmap](docs/roadmap.md) | Remaining hardware, firmware, Android and enclosure work |
+| [tools](tools/) | Draft generation and consistency-check scripts |
+
+![Preliminary placement, not a manufactured PCB](hardware/carrier/r0-draft/placement-preview.svg)
+
+## Inspect and reproduce the draft
+
+Use Python 3.11 or newer, ideally in a virtual environment:
+
+```sh
+python -m pip install -r requirements-dev.txt
+python tools/check_carrier_draft.py
+python tools/build_carrier_draft.py --out-dir build/carrier-r0-draft
+python tools/check_carrier_draft.py --design-dir build/carrier-r0-draft --render
+```
+
+The builder writes to `build/` by default, preserving the checked-in draft.
+Generation creates new KiCad UUIDs. The checks validate syntax and consistency
+between generated pad nets and the manifest; they do not prove electrical safety,
+KiCad compatibility, routing quality or component fit. All schematic pin types
+are currently passive, so meaningful ERC requires pin-type review first.
+
+Open the native files in KiCad for inspection; native-file loading has not yet
+been verified. Read [READ-ME-FIRST.txt](hardware/carrier/r0-draft/READ-ME-FIRST.txt)
+before using the files. Enclosure STL files and manufacturing outputs are not
+available yet.
+
+The repository's existing [GPLv3 license](LICENSE) is retained. Referenced product
+documentation and external projects retain their own licenses; no third-party
+application source or vendor datasheets are bundled here.
