@@ -4,10 +4,15 @@ Add a wired reverse camera to an Android tablet used as an Android Auto display.
 The controller reads a protected reverse-light signal and reports it over USB;
 an Android companion app is planned to display the camera over Open Headunit.
 
-**Status: early prototype design. The PCB is unrouted and has not passed KiCad
-ERC/DRC, mechanical-fit checks, automotive transient tests or vehicle testing.
-Do not order or install the current carrier draft. No working Android app or
-controller firmware is included yet.**
+**Status: USB bench prototype. Android trigger-monitor source, a local demo and
+ESP32-S3 firmware are included. Physical USB/tablet behavior is not yet verified;
+camera preview and automatic camera display are the next milestone. The PCB is
+unrouted and has not passed KiCad ERC/DRC, fit checks, transient tests or vehicle
+testing. Do not order or install the current carrier draft.**
+
+Start with the [first bench test](docs/bench-test.md). Download build artifacts
+from a successful [Bench prototype build](https://github.com/kagedws6/Revcam-Android/actions/workflows/bench-build.yml).
+The Android demo can run before the controller arrives.
 
 ## Current system
 
@@ -35,7 +40,10 @@ complete build BOM. The final carrier assembly BOM will be versioned with its PC
 | [Architecture](docs/architecture.md) | Video path, controller path, power and proposed behavior |
 | [Hardware and sourcing](docs/hardware.md) | Exact selected products, assembly approach and missing measurements |
 | [Validation plan](docs/validation.md) | Bench tests and gates before fabrication/installation |
-| [USB protocol proposal](docs/usb-protocol.md) | Draft state/heartbeat messages; not implemented |
+| [Android app](android/) | USB trigger monitor and local demo; no camera video yet |
+| [Controller firmware](firmware/) | ESP32-S3 native USB state sender and bench switches |
+| [First bench test](docs/bench-test.md) | Installation, GPIO4 switch test and results checklist |
+| [USB protocol](docs/usb-protocol.md) | Implemented v0 state/heartbeat format |
 | [Roadmap](docs/roadmap.md) | Remaining hardware, firmware, Android and enclosure work |
 | [tools](tools/) | Draft generation and consistency-check scripts |
 

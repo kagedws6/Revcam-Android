@@ -7,11 +7,13 @@
 - Draft four protected inputs, two local button inputs and socketed controller.
 - Save native CAD drafts, netlist, preliminary BOM, placement preview and scripts.
 - Check generated-file syntax and pad-net consistency.
+- Implement ESP32-S3 USB firmware, Android trigger monitor and local demo.
+- Add protocol tests, pinned build settings and downloadable CI artifacts.
 
 ## Next: prove the signal and video paths
 
 - Measure the shipped ESP32 mini and verify native USB.
-- Implement minimal controller firmware and an Android USB state receiver.
+- Exercise the included firmware and Android USB receiver on physical hardware.
 - Confirm hub charging plus camera preview on the A9+.
 - Demonstrate button-simulated reverse overlay while Open Headunit stays connected.
 - Measure both startup and frame delay, then test reconnect and failure behavior.
@@ -31,5 +33,6 @@
 - Broadcast radio receiver/antenna experiments as a separate module.
 - Dedicated dashcam integration, preserving independent recording.
 
-No Android application, firmware binary, enclosure STL or manufacturing release
-is included in the current revision. There is no verified Park signal.
+The Android monitor and firmware are bench prototypes; build artifacts come from
+CI. Camera preview, enclosure STL and a manufacturing release remain outstanding.
+There is no verified Park signal.

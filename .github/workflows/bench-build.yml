@@ -1,0 +1,68 @@
+name: Bench prototype build
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.13'
+      - name: Install Android build SDK
+        run: sdkmanager 'platforms;android-36' 'build-tools;35.0.0'
+      - name: Protocol tests, APK and Android lint
+        run: gradle -p android :protocol:test :app:assembleDebug :app:lintDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revcam-bench-apk
+          path: android/app/build/outputs/apk/debug/app-debug.apk
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: android-test-reports
+          path: |
+            android/protocol/build/reports/tests/
+            android/app/build/reports/lint-results-debug.html
+  controller:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Native debounce and wire-format tests
+        run: |
+          mkdir -p build
+          g++ -std=c++17 -Wall -Wextra -Werror firmware/tests/controller_test.cpp -o build/controller-test
+          ./build/controller-test protocol/fixtures/valid-state.json
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.6.0'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.arduino15
+            ~/.cache/arduino
+          key: arduino-esp32-3.3.11-linux-v1
+      - name: Install pinned ESP32 core
+        run: |
+          arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core install esp32:esp32@3.3.11 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      - name: Compile ESP32-S3 native USB firmware
+        run: >-
+          arduino-cli compile --fqbn
+          'esp32:esp32:esp32s3:USBMode=hwcdc,CDCOnBoot=cdc,FlashSize=4M,PSRAM=disabled'
+          --output-dir build/controller firmware/revcam_controller
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revcam-controller-esp32s3
+          path: build/controller/
+          if-no-files-found: error

@@ -1,30 +1,35 @@
-# USB protocol proposal v0 — not implemented
+# USB protocol v0 — bench implementation
 
-Transport: ESP32-S3 native USB CDC, newline-delimited UTF-8 JSON. The tablet is
-USB host. The controller is a USB device powered by the hub. No USB VID/PID is
-assigned by this proposal; choose legitimate identifiers during implementation.
-
-Send a full state immediately when the session opens, on each debounced change,
-and periodically (proposed 250ms heartbeat). Example:
+ESP32-S3 native hardware USB CDC carries newline-delimited ASCII JSON. The tablet
+is USB host; the hub powers the controller. Firmware uses the board's standard
+Espressif identity. The app accepts VID 303A with a single CDC-ACM control/data
+pair. No project VID/PID is allocated. Host settings: 115200 8N1, DTR on, RTS off.
+Opening a session sends `STATE\n`; this command also requests a snapshot.
 
 ```json
-{"v":0,"type":"state","boot_id":"session-token","seq":42,"uptime_ms":12500,"reverse":true,"accessory":true,"aux1":false,"aux2":false,"button1":false,"button2":false}
+{"v":0,"type":"state","device":"revcam-controller","boot_id":"0123456789abcdef","seq":42,"uptime_ms":12500,"reverse":true,"accessory":false,"aux1":false,"aux2":false,"button1":false,"button2":false}
 ```
 
-Use explicit true/false states, not toggle commands. Physical optocoupler GPIOs
-are active low; firmware reports logical asserted states after debounce. Button
-fields are debounced pressed states, not repeated toggles. The Android app derives
-press edges within a session and should not toggle a view from a button already
-held when a new session connects.
+Every snapshot includes all fields. The boot identifier is 16 lowercase hex
+characters. Sequence is an unsigned 32-bit integer, wrapping at 2^32; uptime is a
+nonnegative integer in milliseconds. Signal fields must be JSON booleans. Pins
+are active low; transmitted values are logical assertions after 30ms debounce.
+Snapshots are sent after initial settling, on connection/changes and every 250ms.
 
-Proposed debounce is 30ms; validate against the actual signals. A new boot_id
-indicates a controller restart, while seq and uptime help identify ordering and
-session discontinuities. The app uses its own monotonic receive clock for freshness.
-Treat no valid state for 1000ms as stale; show unavailable status, never assume
-reverse=false. Ignore malformed lines, cap input at 1024 bytes per line, and
-discard an overlong line through the next newline to resynchronize. Reject unsupported
-versions and wrong field types. Reconnect with bounded retries and require full state.
+The receiver caps lines at 1024 bytes and discards malformed or overlong input
+through the next newline. Unsupported versions, wrong types, missing fields and
+trailing JSON are rejected. Within a boot, only forward sequence changes smaller
+than 2^31 with nondecreasing uptime are accepted. A new boot starts a new baseline.
 
-Neither a heartbeat nor a valid reverse state proves the camera has fresh frames.
-Camera freshness must be monitored independently. Values and timing are provisional
-until Android and firmware prototypes are exercised together.
+Freshness uses the Android monotonic receive clock. After 1000ms without an
+accepted advancing state, all signals are UNKNOWN. Duplicate or old frames never
+refresh this timer. Button press edges are counted only between fresh snapshots
+in the same boot; a button held at connection or after a stale period is a baseline.
+
+The foreground session retries a lost connection with a 250–5000ms capped backoff.
+It reopens after 5s without valid progress. Re-enumeration must find one matching
+device; missing permission requires returning to the app. No background permission
+dialog or automatic boot launch is attempted.
+
+Timing and USB behavior still require physical testing. A fresh controller state
+does not prove fresh camera frames. Reverse inactive never establishes Park.

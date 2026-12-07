@@ -1,5 +1,12 @@
 # Generated packages and local environments
 build/
+work/
+android/.gradle/
+android/local.properties
+android/app/build/
+android/protocol/build/
+*.jks
+*.keystore
 .venv/
 __pycache__/
 *.py[cod]
