@@ -1,9 +1,11 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <permission android:name="com.revcam.bench.INTERNAL_USB_RESULT" android:protectionLevel="signature" />
+    <uses-permission android:name="com.revcam.bench.INTERNAL_USB_RESULT" />
     <uses-feature android:name="android.hardware.usb.host" android:required="true" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_CONNECTED_DEVICE" />
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
-    <application android:label="Revcam Bench" android:theme="@android:style/Theme.Material.NoActionBar"
+    <application android:label="Revcam Bench" android:icon="@drawable/ic_controller" android:theme="@android:style/Theme.Material.NoActionBar"
         android:allowBackup="false" android:supportsRtl="true">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>

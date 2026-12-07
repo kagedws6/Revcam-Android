@@ -81,7 +81,7 @@ public final class MainActivity extends Activity {
         });
         IntentFilter filter=new IntentFilter(PERMISSION);
         if(Build.VERSION.SDK_INT>=33)registerReceiver(permissionResult,filter,Context.RECEIVER_NOT_EXPORTED);
-        else registerReceiver(permissionResult,filter);
+        else registerReceiver(permissionResult,filter,"com.revcam.bench.INTERNAL_USB_RESULT",null);
         refresh();
     }
     @Override protected void onStart(){
