@@ -22,18 +22,20 @@ in the revision-specific BOM rather than being inferred from shopping-list conte
 ## Selected candidates
 
 The owner has ordered the hub, USB extensions, AV capture board and RCA adapter.
-Owner-reported delivery estimate: Tuesday, December 8, 2026. Work is paused until
-arrival; see the [project checkpoint](project-status.md) for the resume sequence.
+Owner-reported delivery estimate: Tuesday, December 8, 2026. Pico software work has
+resumed ahead of arrival; see the [project checkpoint](project-status.md).
 Confirm the delivered models/variants against the references below. Jumper wires
 are already available. Tests will use fused vehicle power while parked, so no
 separate bench power supply is required for this build.
 
-An ESP32-family board from another project and an unused camera from an Android
-Auto-style kit may be borrowed **only for initial testing**. Neither model has
-been identified or qualified yet. The owner still intends to buy the main-list
-Aideepen ESP32-S3 Mini and eRapta ERT01 once the prototype is proven. Keep the
-carrier geometry based on the selected Mini; do not redesign around a temporary
-test board or treat temporary hardware as validated final hardware.
+The owner identified an unused **original Raspberry Pi Pico RP2040** by photo.
+It has Micro-USB and bare header holes. It is now supported for initial bench
+tests; see the [Pico guide](pico-bench-test.md). An unused camera from an Android
+Auto-style kit may also be used; its model and voltage are still unknown.
+The main-list Aideepen ESP32-S3 Mini and eRapta ERT01 remain planned purchasing
+options once the prototype is proven. The R0 carrier still uses the S3 Mini
+footprint; choosing Pico for a final carrier would need a separate mechanical
+revision. Software support does not imply that the Pico fits the current socket.
 
 Before borrowing the board, identify its exact chip/board and native USB port,
 check pin assignments, and establish a way to restore its existing project
@@ -47,7 +49,8 @@ Do not apply the ERT01's voltage specification to an unidentified kit camera.
 | Hub | Anker 332 A8355, [B0BQLLB61B](https://www.amazon.com/dp/B0BQLLB61B/) | Ordered; simultaneous charging/video untested |
 | Rear camera | eRapta ERT01 CVBS, [B074KZSVD6](https://www.amazon.com/dp/B074KZSVD6/) | Intended final camera; not ordered; temporary kit camera may be tested first |
 | Capture | ATCCPYDM C2U USB-A, [B0CYBZR77Z](https://www.amazon.com/dp/B0CYBZR77Z/) | Ordered; UVC advertised; power and latency unverified |
-| Controller | Aideepen S3 Mini, [B0H3PJD525](https://www.amazon.com/dp/B0H3PJD525/) | Intended final board; not ordered; temporary board to identify first |
+| Controller | Aideepen S3 Mini, [B0H3PJD525](https://www.amazon.com/dp/B0H3PJD525/) | Main-list carrier candidate; not ordered; original Pico available for initial tests |
+| Bench controller | Original Raspberry Pi Pico RP2040 | User-owned; identified by photo; firmware/app build support added; physical USB test pending |
 | Bench optocoupler | PC817C DIP-4, [B0FND4D41V](https://www.amazon.com/dp/B0FND4D41V/) | Optional loose stock; verify actual parts before use |
 | Video connector | Female RCA terminal adapter, [B09B1S56PD](https://www.amazon.com/dp/B09B1S56PD/) | Ordered; video signal plus shield/ground |
 | USB extension | 12-inch USB-A extension, [B0HF8NJKG2](https://www.amazon.com/dp/B0HF8NJKG2/) | Ordered; strain relief / mounting convenience |

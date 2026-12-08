@@ -32,4 +32,7 @@ int main(int argc, char** argv) {
   assert(fixture == line);
   char small[8];
   assert(encodeState(small, sizeof(small), "0123456789abcdef", 42, 12500, states) >= int(sizeof(small)));
+  bool allFalse[6] = {};
+  n = encodeState(line, sizeof(line), "ffffffffffffffff", UINT32_MAX, UINT64_MAX, allFalse);
+  assert(n == 223 && n < 256); // A whole snapshot must fit the Pico SDK CDC TX FIFO.
 }

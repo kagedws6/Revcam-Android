@@ -1,9 +1,11 @@
 # USB protocol v0 — bench implementation
 
-ESP32-S3 native hardware USB CDC carries newline-delimited ASCII JSON. The tablet
-is USB host; the hub powers the controller. Firmware uses the board's standard
-Espressif identity. The app accepts VID 303A with a single CDC-ACM control/data
-pair. No project VID/PID is allocated. Host settings: 115200 8N1, DTR on, RTS off.
+ESP32-S3 hardware CDC or original Pico RP2040 USB CDC carries newline-delimited
+ASCII JSON. The tablet is USB host; the hub powers the controller. Firmware uses
+the selected board/core's standard USB identity. The app accepts Espressif VID
+303A, or Pico SDK serial VID 2E8A / PID 000A, with a single CDC-ACM control/data
+pair. Pico BOOTSEL and other Pico identities are not accepted. No project VID/PID
+is allocated. Host settings: 115200 8N1, DTR on, RTS off.
 Opening a session sends `STATE\n`; this command also requests a snapshot.
 
 ```json

@@ -11,6 +11,9 @@ Version 0.2.0 also includes a [camera-screen and overlay demo](camera-screen-dem
 
 ## With the S3 Mini
 
+For the owner's original Pico RP2040, use the [Pico bench guide](pico-bench-test.md)
+instead. It uses a different firmware image, USB cable and physical pin numbering.
+
 Flash the [controller firmware](../firmware/README.md) using Arduino IDE or the
 documented pinned CLI configuration. Connect the controller's native USB-C port
 to the Anker hub with a USB-A-to-USB-C data cable. Connect the hub to the tablet

@@ -4,11 +4,11 @@ Add a wired reverse camera to an Android tablet used as an Android Auto display.
 The controller reports reverse state over USB; the Android app includes a simulated
 camera-screen overlay. Live video and vehicle integration are still in development.
 
-**Project paused awaiting parts, estimated Tuesday, December 8, 2026.**
+**Pico software support added while awaiting parts, estimated Tuesday, December 8, 2026.**
 See the [current checkpoint and resume steps](docs/project-status.md).
 
 **Status: USB bench prototype. Android trigger-monitor source, a local demo and
-ESP32-S3 firmware are included. Manual screen and simulated overlay behavior have
+Pico RP2040 and ESP32-S3 firmware are included. Manual screen and simulated overlay behavior have
 been checked on the A9+; physical controller/capture USB behavior is not yet verified.
 Live USB-camera preview and hardware-driven camera display remain outstanding. The PCB is
 unrouted and has not passed KiCad ERC/DRC, fit checks, transient tests or vehicle
@@ -18,6 +18,8 @@ Start with the [first bench test](docs/bench-test.md). Download build artifacts
 from a successful [Bench prototype build](https://github.com/kagedws6/Revcam-Android/actions/workflows/bench-build.yml).
 The Android demo can run before the controller arrives.
 Try the [camera-screen and overlay demo](docs/camera-screen-demo.md) on the tablet.
+For the owner's original Pico, use the [Pico UF2 and jumper-test guide](docs/pico-bench-test.md)
+with Android app **0.3.0-pico** or later. Physical Pico USB tests are still pending.
 
 ## Current system
 

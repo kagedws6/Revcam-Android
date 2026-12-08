@@ -1,12 +1,13 @@
 package com.revcam.bench;
 
 import android.hardware.usb.*;
+import com.revcam.protocol.ControllerUsbIdentity;
 import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
-/** Narrow native CDC-ACM transport for one Espressif serial function, not UVC. */
+/** Narrow native CDC-ACM transport for supported controllers, not UVC. */
 final class UsbCdcTransport implements AutoCloseable {
     private final UsbDeviceConnection connection;
     private final UsbInterface control, data;
@@ -14,7 +15,7 @@ final class UsbCdcTransport implements AutoCloseable {
     private volatile boolean closed;
 
     static boolean supports(UsbDevice device) {
-        if (device.getVendorId() != 0x303a) return false;
+        if (!ControllerUsbIdentity.supports(device.getVendorId(), device.getProductId())) return false;
         int controls=0, streams=0;
         for(int i=0;i<device.getInterfaceCount();i++) {
             UsbInterface it=device.getInterface(i);
@@ -38,11 +39,11 @@ final class UsbCdcTransport implements AutoCloseable {
         return null;
     }
     UsbCdcTransport(UsbManager manager,UsbDevice device) throws IOException {
-        if(!supports(device))throw new IOException("Expected one native Espressif CDC-ACM port");
+        if(!supports(device))throw new IOException("Expected one supported native CDC-ACM port");
         UsbInterface c=null,d=null;
         for(int i=0;i<device.getInterfaceCount();i++) {
             UsbInterface it=device.getInterface(i);
-            if(it.getInterfaceClass()==UsbConstants.USB_CLASS_COMM)c=it;
+            if(it.getInterfaceClass()==UsbConstants.USB_CLASS_COMM && it.getInterfaceSubclass()==2)c=it;
             if(it.getInterfaceClass()==UsbConstants.USB_CLASS_CDC_DATA)d=it;
         }
         control=c;data=d;input=bulk(data,true);output=bulk(data,false);

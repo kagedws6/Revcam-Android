@@ -37,6 +37,32 @@ jobs:
           path: |
             android/protocol/build/reports/tests/
             android/app/build/reports/lint-results-debug.html
+  pico:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.6.0'
+      - uses: actions/cache@v4
+        with:
+          path: |
+            ~/.arduino15
+            ~/.cache/arduino
+          key: arduino-pico-6.4.0-linux-v1
+      - name: Install pinned Arduino-Pico core
+        run: |
+          arduino-cli core update-index --additional-urls https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+          arduino-cli core install rp2040:rp2040@6.4.0 --additional-urls https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+      - name: Compile original Raspberry Pi Pico
+        run: >-
+          arduino-cli compile --fqbn 'rp2040:rp2040:rpipico:usbstack=picosdk'
+          --output-dir build/controller-pico firmware/revcam_controller
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revcam-controller-pico-rp2040
+          path: build/controller-pico/*.uf2
+          if-no-files-found: error
   controller:
     runs-on: ubuntu-latest
     steps:

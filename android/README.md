@@ -9,13 +9,19 @@ reverse overlay. See the [camera-screen demo guide](../docs/camera-screen-demo.m
 The owner must grant Android's Appear on top permission for the overlay; the manual
 screen works without it. The overlay's simulated trigger is independent of USB.
 
+Version **0.3.0-pico** also recognizes the original Pico running this project's
+Arduino-Pico firmware. See the [Pico bench guide](../docs/pico-bench-test.md).
+
 **This revision does not display camera video or automatically start at boot.**
 It requests USB-device access, optional notification permission and optional overlay
 access. It has no camera, location, microphone or internet permission.
 
 The live USB session uses a user-started `connectedDevice` foreground service with
-a Stop notification action. Only native Espressif (VID 303A) devices exposing one
-CDC-ACM control/data pair are selectable. UVC capture adapters are not claimed.
+a Stop notification action. Native Espressif (VID 303A) and Pico SDK serial
+(VID 2E8A / PID 000A) devices exposing one CDC-ACM control/data pair are selectable.
+The Pico BOOTSEL device and other Pico USB identities are excluded. Identity and
+descriptors are selection hints; fresh, advancing Revcam protocol messages are
+still required before any state is trusted. UVC capture adapters are not claimed.
 The transport is deliberately narrow; CP210x/CH340 bridges and composite devices
 with multiple serial functions need separate support rather than guessed interfaces.
 

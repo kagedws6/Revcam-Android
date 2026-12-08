@@ -18,6 +18,10 @@ The build resolves these dependencies, which retain their respective licenses:
   https://github.com/espressif/arduino-esp32/tree/3.3.11 licenses. Arduino core
   contributions are primarily LGPL 2.1; bundled SDK components have separate licenses.
 - Existing draft tools resolve Pillow and sexpdata under their own licenses.
+- Pico builds resolve Earle Philhower Arduino-Pico **6.4.0** and its bundled SDK
+  dependencies under their upstream licenses. Arduino-Pico core is LGPL 2.1 or
+  later; the Raspberry Pi Pico SDK is BSD-3-Clause and TinyUSB is MIT. See
+  https://github.com/earlephilhower/arduino-pico/tree/6.4.0 for component notices.
 
 No vendor datasheets, Open Headunit code or USB serial driver library source is
 bundled in this repository. The app's narrow CDC transport uses Android's USB APIs.

@@ -74,7 +74,7 @@ public final class MainActivity extends Activity {
         mode=text(layout,"NO ACTIVE SESSION",18);
         reverse=text(layout,"REVERSE: UNKNOWN",34);
         reverse.setPadding(0,dp(28),0,dp(20));
-        status=text(layout,"Connect the ESP32 through the tablet’s USB hub.",18);
+        status=text(layout,"Connect the Pico or ESP32-S3 through the tablet’s USB hub.",18);
         details=text(layout,"Waiting for a valid controller snapshot.",15);
         devices=new Spinner(this);layout.addView(devices);
         button(layout,"Refresh USB devices",v->refresh());
@@ -88,7 +88,7 @@ public final class MainActivity extends Activity {
         demoToggle=button(layout,"Toggle simulated reverse",v->demoReverse=!demoReverse);
         demoToggle.setVisibility(View.GONE);
         text(layout,"BENCH USE: connect test switches between GPIO4–9 and GND only. Vehicle voltage requires the protected input circuit. Demo states are simulated.",15);
-        text(layout,"Native Espressif CDC-ACM devices only. No camera, microphone, location or internet permissions are requested.",14);
+        text(layout,"Pico (Revcam firmware) and native ESP32-S3 CDC controllers. No camera, microphone, location or internet permissions are requested.",14);
         if(Build.VERSION.SDK_INT>=33)button(layout,"Allow session notification (optional)",v->{
             if(checkSelfPermission(Manifest.permission.POST_NOTIFICATIONS)!=PackageManager.PERMISSION_GRANTED)
                 requestPermissions(new String[]{Manifest.permission.POST_NOTIFICATIONS},3);
@@ -125,8 +125,9 @@ public final class MainActivity extends Activity {
     private void refresh(){
         candidates=UsbCdcTransport.candidates(usb);
         List<String> labels=new ArrayList<>();
-        for(UsbDevice d:candidates)labels.add(String.format(Locale.US,"ESP32 %04X:%04X · %s",d.getVendorId(),d.getProductId(),d.getDeviceName()));
-        if(labels.isEmpty())labels.add("No native ESP32 CDC controller found");
+        for(UsbDevice d:candidates)labels.add(String.format(Locale.US,"%s %04X:%04X · %s",
+                ControllerUsbIdentity.name(d.getVendorId(),d.getProductId()),d.getVendorId(),d.getProductId(),d.getDeviceName()));
+        if(labels.isEmpty())labels.add("No supported USB controller found");
         ArrayAdapter<String> adapter=new ArrayAdapter<>(this,android.R.layout.simple_spinner_item,labels);
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);devices.setAdapter(adapter);
     }
