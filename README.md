@@ -21,6 +21,9 @@ Try the [camera-screen and overlay demo](docs/camera-screen-demo.md) on the tabl
 For the owner's original Pico, use the [Pico UF2 and jumper-test guide](docs/pico-bench-test.md)
 with Android app **0.3.0-pico** or later. Physical Pico USB tests are still pending.
 
+The capture board has arrived. Download/print the [capture shell prototype](hardware/enclosures/capture/r0-prototype/)
+with its external RCA mounting tab; start with the fit-check tray before the full case.
+
 ## Current system
 
 - 2012 Kia Soul; factory radio receives tablet audio through its 3.5 mm AUX input.

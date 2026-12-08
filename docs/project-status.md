@@ -1,5 +1,9 @@
 # Project checkpoint — December 7, 2026
 
+December 8 update: the capture device has arrived. A [printable capture shell](../hardware/enclosures/capture/r0-prototype/)
+now includes a removable lid, RCA mounting tab and an open fit tray. CAD/mesh
+checks passed; actual board/connector/screw fit and heat/load tests remain pending.
+
 Pico software work resumed at the owner's request after identifying an unused
 original Raspberry Pi Pico RP2040. Other hardware testing awaits parts. Estimated
 delivery: **Tuesday, December 8, 2026**, as reported by the owner; not a confirmed

@@ -48,12 +48,17 @@ Do not apply the ERT01's voltage specification to an unidentified kit camera.
 | Tablet | Samsung Galaxy Tab A9+, Android 16 / One UI 8 | User-owned |
 | Hub | Anker 332 A8355, [B0BQLLB61B](https://www.amazon.com/dp/B0BQLLB61B/) | Ordered; simultaneous charging/video untested |
 | Rear camera | eRapta ERT01 CVBS, [B074KZSVD6](https://www.amazon.com/dp/B074KZSVD6/) | Intended final camera; not ordered; temporary kit camera may be tested first |
-| Capture | ATCCPYDM C2U USB-A, [B0CYBZR77Z](https://www.amazon.com/dp/B0CYBZR77Z/) | Ordered; UVC advertised; power and latency unverified |
+| Capture | ATCCPYDM C2U USB-A, [B0CYBZR77Z](https://www.amazon.com/dp/B0CYBZR77Z/) | Arrived; UVC advertised; power and latency unverified |
 | Controller | Aideepen S3 Mini, [B0H3PJD525](https://www.amazon.com/dp/B0H3PJD525/) | Main-list carrier candidate; not ordered; original Pico available for initial tests |
 | Bench controller | Original Raspberry Pi Pico RP2040 | User-owned; identified by photo; firmware/app build support added; physical USB test pending |
 | Bench optocoupler | PC817C DIP-4, [B0FND4D41V](https://www.amazon.com/dp/B0FND4D41V/) | Optional loose stock; verify actual parts before use |
 | Video connector | Female RCA terminal adapter, [B09B1S56PD](https://www.amazon.com/dp/B09B1S56PD/) | Ordered; video signal plus shield/ground |
 | USB extension | 12-inch USB-A extension, [B0HF8NJKG2](https://www.amazon.com/dp/B0HF8NJKG2/) | Ordered; strain relief / mounting convenience |
+
+The capture board has now arrived. A [capture-board shell prototype](../hardware/enclosures/capture/r0-prototype/)
+includes a removable lid and an external zip-tie/glue tab for the RCA adapter.
+The owner measured its component envelope as 0.25in / 6.35mm; footprint estimates
+still require a printed fit check. This shell is independent of the controller carrier.
 
 The specified ERT01 needs vehicle-side 12–24V, not the capture board's 5V camera output.
 Confirm any existing factory camera wiring before reuse: voltage, pinout and

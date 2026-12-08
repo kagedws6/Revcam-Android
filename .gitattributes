@@ -7,3 +7,5 @@ gradlew text eol=lf
 *.cpp text eol=lf
 *.h text eol=lf
 *.jar binary
+*.stl binary
+*.png binary
